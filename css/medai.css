@@ -1,0 +1,153 @@
+/* XL — أقل من 1200px */
+@media (max-width: 1199.98px) {
+  .hero .form {
+    width: 60% ;
+  }
+
+  .barnds .items .item {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* LG — أقل من 992px */
+
+@media (max-width: 991.98px) {
+  /* start navbar */
+
+  .navbar ul {
+    display: none;
+  }
+
+  .navbar .moblie {
+    display: flex;
+  }
+  /* end navbar */
+
+  /* ==================================== start hero ====================  */
+
+  .hero h1 {
+  }
+  .hero .form input {
+    padding-left: 10px !important;
+  }
+  .about .items .item {
+    width: calc(100% / 2 - 25px);
+  }
+  /* ==================================== end hero ====================  */
+  /* ==================================== start card ====================  */
+  .cards .items .item {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+  .cards .items .cards-content {
+    order: 1;
+  }
+  .cards .main-btn {
+    width: 100%;
+  }
+  .d-none {
+    display: none;
+  }
+  /* ==================================== end card ====================  */
+}
+
+/* MD — أقل من 768px */
+@media (max-width: 767.98px) {
+  /* ==================================== start hero ====================  */
+
+  .hero .inner-hero {
+    text-align: center;
+  }
+  .hero .inner-hero h1 {
+    font-size: 40px;
+  }
+  .hero .inner-hero p {
+    font-size: 16px;
+    max-width: 80%;
+    margin: 40px auto;
+  }
+  .hero .form {
+    width: 100%;
+    margin: auto;
+  }
+  /* ==================================== end hero ====================  */
+
+  .details .items .item {
+    width: calc(50% - 25px);
+    margin-bottom: 30px;
+  }
+
+  .details .header h2 {
+    font-size: 30px;
+  }
+
+  /* start cards */
+  .cards .items .item h2 {
+    font-size: 30px;
+  }
+  .cards .items .item p {
+    font-size: 13px;
+  }
+  /* end cards */
+
+  .footer .items .item {
+    width: calc(100% / 2 - 25px);
+  }
+}
+
+/* SM — أقل من 576px */
+@media (max-width: 575.98px) {
+  /* ==================================== start hero ====================  */
+
+  .hero .inner-hero h1 {
+    font-size: 35px;
+  }
+  .hero .inner-hero p {
+    font-size: 12px;
+    margin: 40px auto;
+  }
+  .hero .inner-hero .form {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+  .hero .inner-hero .form input {
+    padding: 25px 20px;
+    /* margin-bottom: 120px; */
+  }
+  .hero .form .btn {
+    position: static !important;
+  }
+  /* ==================================== end hero ====================  */
+
+  /* ==================================== start about ====================  */
+
+  .about .items .item {
+    width: 100%;
+  }
+  /* ==================================== end about ====================  */
+  /* ==================================== start details ====================  */
+
+  .details .items {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .details .items .item {
+    flex-direction: column;
+  }
+  .details .items .item img {
+    transform: rotate(90deg);
+    width: 40px;
+  }
+  .details .items .item {
+    text-align: center;
+  }
+  /* ==================================== end details ====================  */
+
+  .footer .items .item {
+    width: 100%;
+  }
+}
